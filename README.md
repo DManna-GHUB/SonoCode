@@ -1,8 +1,3 @@
-# SonoCode v1.0.0
-
-### Over-the-Air Acoustic Data Communication System
-
-
 <h1 align="center">SonoCode v1.0.0</h1>
 
 <h3 align="center">Over-the-Air Acoustic Data Communication System</h3>
