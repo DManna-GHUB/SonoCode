@@ -2,13 +2,29 @@
 
 ### Over-the-Air Acoustic Data Communication System
 
-\<p align="center">   \<img src="Logo/logo.png" alt="SonoCode Logo" width="120"> \</p>
 
-\<p align="center">   \*\*Transforming ordinary audio into an acoustic data channel.\*\* \</p>
+<h1 align="center">SonoCode v1.0.0</h1>
 
-\<p align="center">   ![Version]\([https://img.shields.io/badge/version-1.0.0-orange](https://img.shields.io/badge/version-1.0.0-orange))   ![Status]\([https://img.shields.io/badge/status-Experimental%20Prototype-blue](https://img.shields.io/badge/status-Experimental%20Prototype-blue))   ![Language]\([https://img.shields.io/badge/language-Python-yellow](https://img.shields.io/badge/language-Python-yellow))   ![Platform]\([https://img.shields.io/badge/platform-Windows-0078D6](https://img.shields.io/badge/platform-Windows-0078D6))   ![Modulation]\([https://img.shields.io/badge/modulation-4--FSK-green](https://img.shields.io/badge/modulation-4--FSK-green)) \</p>
+<h3 align="center">Over-the-Air Acoustic Data Communication System</h3>
+
+<p align="center">
+  <img src="Logo/logo.png" alt="SonoCode Logo" width="120">
+</p>
+
+<p align="center">
+  <strong>Transforming ordinary audio into an acoustic data channel.</strong>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/version-1.0.0-orange">
+  <img src="https://img.shields.io/badge/status-Experimental%20Prototype-blue">
+  <img src="https://img.shields.io/badge/language-Python-yellow">
+  <img src="https://img.shields.io/badge/platform-Windows-0078D6">
+  <img src="https://img.shields.io/badge/modulation-4--FSK-green">
+</p>
 
 ---
+
 
 ## 1. Project Overview
 
@@ -484,10 +500,10 @@ Potential future improvements include:
 
 ---
 
-\<p align="center">
+<p align="center">
 
-**SonoCode — Turning ordinary music(song) into an acoustic data channel.**
+**SonoCode — Turning ordinary music into an acoustic data channel.**
 
 Developed as an independent engineering project exploring acoustic communication, digital modulation, and real-time audio signal processing.
 
-\</p>
+</p>
