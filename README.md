@@ -305,31 +305,63 @@ The application is organized into modular components separating the transmitter,
 | `diagnostics/` | Diagnostic and testing utilities                                                    |
 | `tests/`       | Automated software and protocol tests                                               |
 
-### Encoder GUI
+---
 
-The Encoder interface provides:
+## Application Interface
 
-- Source audio file selection.
-- Text payload input.
-- Adjustable FSK amplitude.
-- Adjustable music gain.
-- Embedding timestamp configuration.
-- Source and output audio information.
-- Encoding controls.
+SonoCode provides two dedicated graphical interfaces for controlling the transmission and reception processes.
 
-### Decoder GUI
+### Encoder Interface
 
-The Decoder interface provides:
+The Encoder GUI allows the user to select a source audio file, enter the text payload, configure FSK amplitude and music gain, specify the embedding timestamp, and initiate the encoding process.
 
-- Live microphone acquisition.
-- Input-device identification.
-- Requested and actual sample-rate reporting.
-- Continuous listening status.
-- Terminal-style diagnostic output.
-- Decoded-text display.
-- Clipboard functionality.
+![SonoCode Encoder Interface](docs/images/encoder_UI.jpeg)
 
-Both interfaces provide a graphical control layer over the underlying signal-processing modules.
+### Decoder Interface
+
+The Decoder GUI provides real-time microphone monitoring, audio acquisition status, receiver diagnostics, and a dedicated interface for displaying recovered text.
+
+![SonoCode Decoder Interface](docs/images/decoder_UI.jpeg)
+
+---
+
+## Hardware Implementation
+
+The experimental setup uses a loudspeaker for acoustic transmission and a USB condenser microphone for receiving the modulated audio signal.
+
+### Complete Experimental Setup
+
+The complete SonoCode hardware arrangement used during over-the-air acoustic transmission experiments.
+
+![Complete SonoCode Hardware Setup](docs/images/Full_Stack.jpeg)
+
+### Microphone Assembly
+
+The receiving microphone is mounted using a dedicated stand and shock-mount arrangement to provide stable positioning during acoustic signal acquisition.
+
+![SonoCode Microphone Assembly](docs/images/Hardware_UI.jpeg)
+
+### Receiving Microphone
+
+Close-up view of the Maono PM421 USB condenser microphone used to capture the transmitted high-frequency acoustic signal.
+
+![Maono PM421 Receiving Microphone](docs/images/Mic.jpeg)
+
+---
+
+## Live Demonstration
+
+A practical demonstration of SonoCode is publicly available on Instagram, showcasing the experimental hardware arrangement and operation of the acoustic data communication system.
+
+<p align="center">
+
+[![Watch SonoCode Demonstration](https://img.shields.io/badge/Instagram-Watch%20Project%20Demonstration-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/reel/DdvmZgegLji/?bqrl=bGU3dDV6anh1MnVw)
+
+</p>
+
+**Demonstration:** [SonoCode — Over-the-Air Audio Encoder and Decoder](https://www.instagram.com/reel/DdvmZgegLji/?bqrl=bGU3dDV6anh1MnVw)
+
+The demonstration provides a visual overview of the Encoder and Decoder interfaces, physical audio hardware, and experimental acoustic transmission process.
 
 ---
 
