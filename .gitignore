@@ -1,0 +1,33 @@
+
+# Python virtual environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Testing cache
+.pytest_cache/
+.coverage
+htmlcov/
+
+# IDE-specific settings
+.vscode/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Generated audio and recordings
+music.wav
+recordings/
+*.tmp
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Exclude copyrighted experimental recording
+music.wav
