@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <strong>Transforming ordinary audio into an acoustic data channel.</strong>
+  <strong>Transforming ordinary music into an acoustic data channel.</strong>
 </p>
 
 <p align="center">
@@ -21,7 +21,7 @@
 ---
 
 
-## 1. Project Overview
+## 1. Overview
 
 **SonoCode** is an experimental Over-the-Air (OTA) acoustic data communication system that explores the transmission of digital information through sound waves.
 
@@ -75,7 +75,7 @@ Music Overlay & Audio Mixing
 96 kHz WAV Generation
         |
         v
-DAC → Loudspeaker
+DAC → Speaker
 ```
 
 ### Acoustic Channel
@@ -89,7 +89,7 @@ The receiver continuously monitors the selected microphone input, detects incomi
 **Processing pipeline:**
 
 ```text
-Loudspeaker → Acoustic Channel → Microphone
+Speaker → Acoustic Channel → Microphone
                                       |
                                       v
                               Audio Acquisition
@@ -176,7 +176,7 @@ Using 18.5 kHz as the reference carrier, the measured relative differences and c
 
 Frequency-dependent equalization was incorporated to compensate for the unequal carrier response and improve detection consistency.
 
-*Note: These are experimental calibration measurements from the tested hardware configuration, not universal speaker or microphone specifications.*
+*Note: These are experimental calibration measurements from the tested hardware configuration*
 
 ---
 
@@ -498,8 +498,6 @@ The Encoder is used to generate the music-embedded transmission file. The Decode
 
 SonoCode is an experimental acoustic communication prototype. Its performance depends on the frequency response of the playback and recording hardware, acoustic distance, microphone gain, speaker output level, and surrounding noise.
 
-The selected high-frequency carriers are near the upper limit of typical human hearing; they should not be described as universally inaudible or ultrasonic.
-
 Potential future improvements include:
 
 - Increasing effective payload throughput.
@@ -521,7 +519,7 @@ Potential future improvements include:
 | Category           | Acoustic Data Communication                                     |
 | Modulation         | 4-FSK                                                           |
 | Implementation     | Python                                                          |
-| Platform           | Windows                                                         |
+| Platform           | Windows                                                          |
 | Development Status | Experimental Prototype                                          |
 | Repository         | [DManna-GHUB/SonoCode](https://github.com/DManna-GHUB/SonoCode) |
 
